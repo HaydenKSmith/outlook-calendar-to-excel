@@ -2,6 +2,18 @@
 
 A small production or maintenance team often plans work on a shared Outlook calendar: each appointment carries the date, line or area, job code, quantity, and job type in the subject. Someone then retypes those rows into an Excel planning workbook. When the calendar changes, the workbook stays stale until the next manual pass, and the two copies drift apart.
 
+![Before and after: an Outlook calendar CSV export and the refreshed Excel schedule with its Exceptions sheet](docs/images/before-after.png)
+
+## Quick start on Windows
+
+Python 3.10 or later is required ([python.org](https://www.python.org/downloads/)).
+
+Double-click `run.bat` in the repository folder. It creates a virtual environment in `.venv`, installs the package, and refreshes the schedule for January 2027 from the sample Outlook export files, so no Microsoft account is needed.
+
+When it finishes, open `output\production_schedule.xlsx`.
+
+The rest of this README describes the project in detail, including manual setup for Windows, Linux and macOS.
+
 This project refreshes that workbook from the calendar. The primary route reads a shared or delegated calendar through Microsoft Graph. When API access is not available, the same command reads Outlook's standard CSV or ICS export from a known folder. Subjects that follow the configured convention become columns. Subjects that do not parse stay on the Entries sheet and are also listed on Exceptions, so a bad title is visible instead of disappearing.
 
 ## Before and after
@@ -219,6 +231,12 @@ GitHub Actions runs the same suite on Python 3.10 and 3.12.
 - **Locale.** The CSV reader accepts common US, ISO, and day-first dates, but an unusual Outlook locale can still produce a header or date spelling the parser does not recognise.
 - **Private items.** A shared calendar may hide private appointment details. Those events can arrive with a blank or placeholder subject and will be flagged as exceptions.
 - **One calendar per refresh.** The CLI reads one named calendar (or the default calendar). It does not merge several calendars in one run.
+
+## Related projects
+
+- [weekly-email-report](https://github.com/HaydenKSmith/weekly-email-report): Build a weekly operations summary with charts and email it on a schedule.
+- [excel-report-automation](https://github.com/HaydenKSmith/excel-report-automation): Consolidate weekly site timesheets from several Excel workbooks into one validated master workbook.
+- [excel-to-sql-pipeline](https://github.com/HaydenKSmith/excel-to-sql-pipeline): Load messy Excel workbooks into a validated SQLite or PostgreSQL database.
 
 ## License
 
