@@ -1,0 +1,8 @@
+"Subject","Start Date","Start Time","End Date","End Time","All day event","Reminder on/off","Reminder Date","Reminder Time","Meeting Organizer","Required Attendees","Optional Attendees","Meeting Resources","Billing Information","Categories","Description","Location","Mileage","Priority","Private","Sensitivity","Show time as"
+"L1 | JOB-104 | 500 | Full run","01/15/2027","08:00:00 AM","01/15/2027","04:00:00 PM","False","False","","","","","","","","Production","First shift run","Line 1","","Normal","False","Normal","Busy"
+"L2 | JOB-210 | 120 | Changeover","01/16/2027","08:00:00 AM","01/16/2027","12:00:00 PM","False","False","","","","","","","","Production","Tooling change","Line 2","","Normal","False","Normal","Busy"
+"MAINT | WO-88 | 1 | Preventive","01/18/2027","01:00:00 PM","01/18/2027","03:00:00 PM","False","False","","","","","","","","Maintenance","Monthly inspection","Bay A","","Normal","False","Normal","Busy"
+"Line 3 setup","01/19/2027","09:00:00 AM","01/19/2027","11:00:00 AM","False","False","","","","","","","","","Subject was typed without the usual fields","Line 3","","Normal","False","Normal","Busy"
+"L1 | JOB-301 | lots | Full run","01/20/2027","08:00:00 AM","01/20/2027","04:00:00 PM","False","False","","","","","","","","Production","Quantity is not numeric","Line 1","","Normal","False","Normal","Busy"
+"Plant | Shutdown | 0 | All areas","01/22/2027","12:00:00 AM","01/23/2027","12:00:00 AM","True","False","","","","","","","","","Planned shutdown","Plant","","Normal","False","Normal","Free"
+"L2 |  | 40 | Inspection","01/21/2027","10:00:00 AM","01/21/2027","11:00:00 AM","False","False","","","","","","","","","Missing job code","Line 2","","Normal","False","Normal","Busy"
